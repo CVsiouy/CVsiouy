@@ -15,28 +15,28 @@
       <!-- Ticker row 1 -->
       <text y="20" font-family="Consolas, monospace" font-size="13" fill="#e6edf3">
         <tspan x="20" fill="#00D4FF" font-weight="bold">NIFTY50</tspan>
-        <tspan fill="#EF4444"> ▼ 25,465 -1.02%</tspan>
+        <tspan fill="#EF4444"> ▼ 25,441 -1.12%</tspan>
         <tspan x="200" fill="#00D4FF" font-weight="bold">BANKNIFTY</tspan>
-        <tspan fill="#EF4444"> ▼ 62,739 -1.83%</tspan>
+        <tspan fill="#EF4444"> ▼ 62,859 -1.64%</tspan>
         <tspan x="420" fill="#F59E0B" font-weight="bold">BTC</tspan>
-        <tspan fill="#10B981"> ▲ $48,623 +8.09%</tspan>
+        <tspan fill="#EF4444"> ▼ $47,152 -1.71%</tspan>
         <tspan x="620" fill="#7C3AED" font-weight="bold">NASDAQ</tspan>
         <tspan fill="#EF4444"> ▼ 24,746 -1.08%</tspan>
         <tspan x="820" fill="#00D4FF" font-weight="bold">ETH</tspan>
-        <tspan fill="#10B981"> ▲ $1,564 +5.25%</tspan>
+        <tspan fill="#EF4444"> ▼ $1,518 -1.74%</tspan>
       </text>
       <!-- Duplicate for seamless loop -->
       <text y="20" font-family="Consolas, monospace" font-size="13" fill="#e6edf3">
         <tspan x="920" fill="#00D4FF" font-weight="bold">NIFTY50</tspan>
-        <tspan fill="#EF4444"> ▼ 25,465 -1.02%</tspan>
+        <tspan fill="#EF4444"> ▼ 25,441 -1.12%</tspan>
         <tspan x="1100" fill="#00D4FF" font-weight="bold">BANKNIFTY</tspan>
-        <tspan fill="#EF4444"> ▼ 62,739 -1.83%</tspan>
+        <tspan fill="#EF4444"> ▼ 62,859 -1.64%</tspan>
         <tspan x="1320" fill="#F59E0B" font-weight="bold">BTC</tspan>
-        <tspan fill="#10B981"> ▲ $48,623 +8.09%</tspan>
+        <tspan fill="#EF4444"> ▼ $47,152 -1.71%</tspan>
         <tspan x="1520" fill="#7C3AED" font-weight="bold">NASDAQ</tspan>
         <tspan fill="#EF4444"> ▼ 24,746 -1.08%</tspan>
         <tspan x="1720" fill="#00D4FF" font-weight="bold">ETH</tspan>
-        <tspan fill="#10B981"> ▲ $1,564 +5.25%</tspan>
+        <tspan fill="#EF4444"> ▼ $1,518 -1.74%</tspan>
       </text>
       <text y="38" font-family="Consolas, monospace" font-size="11" fill="#64748b">
         <tspan x="20">⚡ LIVE MARKET PULSE</tspan>
